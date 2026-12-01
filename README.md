@@ -20,7 +20,7 @@ Start with [`prompt.ts`](src/lib/prompt.ts), [`schema.ts`](src/lib/schema.ts) an
 - **Two checks.** Strict mode fixes the shape; zod checks the rules it can't express, such as "2-3 outfits". A bad reply gets one repair attempt. (`tool_choice` is `auto` because this model rejects forced tool use.)
 - **Made to scan.** Word limits keep text short, and each garment comes from a fixed list that picks its icon.
 - **The prompt** has a 1-5 formality scale, the ambiguity rule, style rules and four examples that are kept out of the test set.
-- **No male default.** With "Either" selected, outfits cover a dress or skirt as well as trousers. People can also choose Women or Men.
+- **No default.** With "Either" selected, outfits cover a dress or skirt as well as trousers. People can also choose Women or Men.
 - **Untrusted input** is wrapped in tags and treated as data, never as instructions.
 
 ## Vague or unclear input
