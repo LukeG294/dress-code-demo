@@ -50,9 +50,9 @@ Read the score with care: two expected results were changed after seeing the out
 
 ## What I'd build next
 
-- **Bring in the group chat:** share the decoded dress code so friends can weigh in (polished share flow with a link to the decoder)
-- **Judge the advice:** let people rate or comment on a result, so quality is judged by those wearing it.
-- **Learn real language:** see which questions people skip or answer in their own words, and use that to improve the decoding.
+- **Bring in the group chat:** share the decoded dress code so friends can weigh in (polished share flow with a link to the decoder/main app)
+- **Judge the advice:** let people rate or comment on a result, so quality is vetted by real people.
+- **Learn real language:** see which questions people skip or choose to answer in their own words, and use that to improve the decoding.
 
 ## Run locally
 
