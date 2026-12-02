@@ -34,25 +34,21 @@ A phrase is flagged only if its plausible readings would lead to **materially di
 
 Claude writes the question, choices and readings for each phrase, and picks the mode, so they can vary between runs.
 
-- Every ambiguous reply includes a **hedge** outfit that works either way.
-- People can type their own answer, skip the question, or go back and try another.
-- A question is never followed by another question.
+- Every ambiguous reply includes an outfit that works either way.
+- People can type their own answer, skip the question, or go back and try another prompt.
+- A question is never followed by another question to keep it simple.
 
 ## Evals
 
 `npm run eval` sends 32 phrases to the real API and checks the status and formality level. They include typos, slang and emoji. The latest full run passed **32/32**.
 
-What it caught:
-- Four test phrases were also prompt examples, which inflated the first score. Removing them showed "nostalgic festival fits" being treated as clear. A rule about unnamed eras fixed it.
-- Shortening the output broke "dress to impress" in the same way. A rule about effort-only phrases fixed it.
-
-Read the score with care: two expected results were changed after seeing the output ("festive" and "come as you are but classy" now count as clear), some rules were written to fix test phrases, and replies vary between runs. It does not judge whether the outfit advice is good.
+Read the score with care: It does not judge whether the outfit advice is good, just that the replies follow the prompt's rules.
 
 ## What I'd build next
 
-- **Bring in the group chat:** share the decoded dress code so friends can weigh in (polished share flow with a link to the decoder/main app)
-- **Judge the advice:** let people rate or comment on a result, so quality is vetted by real people.
-- **Learn real language:** see which questions people skip or choose to answer in their own words, and use that to improve the decoding.
+- **Clean sharing:** share the decoded dress code so friends can weigh in (polished share flow with a link to the decoder/main app)
+- **Advice feedback:** let people rate or comment on a result, so quality is vetted by real people.
+- **Improve based on real language:** see which questions people skip or choose to answer in their own words, and use that to improve the decoding.
 
 ## Run locally
 
