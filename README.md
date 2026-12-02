@@ -40,7 +40,7 @@ Claude writes the question, choices and readings for each phrase, and picks the 
 
 ## Evals
 
-`npm run eval` sends 32 phrases to the real API and checks the status and formality level. They include typos, slang and emoji ("blk tie optnl", "no cap what do i even wear 😭"). The latest full run passed **32/32**.
+`npm run eval` sends 32 phrases to the real API and checks the status and formality level. They include typos, slang and emoji. The latest full run passed **32/32**.
 
 What it caught:
 - Four test phrases were also prompt examples, which inflated the first score. Removing them showed "nostalgic festival fits" being treated as clear. A rule about unnamed eras fixed it.
